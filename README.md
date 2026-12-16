@@ -4,6 +4,9 @@
 
 EduFloodgate-Modded is EduFloodgate for Fabric and NeoForge servers, forked from [Floodgate-Modded](https://github.com/GeyserMC/Floodgate-Modded). It lets Minecraft: Education Edition players join online-mode Java servers through [EduGeyser](https://github.com/EduGeyser/EduGeyser) and keeps what Floodgate does for Bedrock Edition players.
 
+> [!WARNING]
+> EduFloodgate-Modded is an independent fork of Floodgate-Modded. It isn't made by GeyserMC and isn't affiliated with GeyserMC or Microsoft. Please don't ask GeyserMC for help with EduFloodgate or EduGeyser, because they can't help you. Ask on the [EduGeyser Discord](https://edugeyser.org/discord) instead.
+
 Website and documentation: [edugeyser.org](https://edugeyser.org)
 
 ## Platforms
